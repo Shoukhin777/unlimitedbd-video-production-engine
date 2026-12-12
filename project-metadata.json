@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-video-production-engine",
+  "title": "UnlimitedBD Video Production Engine",
+  "summary": "Assemble a numbered sequence of trusted PNG frames and optional local WAV narration into a bounded MP4 using an explicitly selected FFmpeg binary.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Frame count, fps and even output dimensions; trusted frame directory, optional audio file and new output path.",
+    "outputs": "MP4 encode job plan or actual encoded file.",
+    "limitations": "No synthetic video creation by itself, remote media, arbitrary FFmpeg arguments or GPU selection. External FFmpeg build and codec licenses apply. Trusted local media only; max 600 frames and 1920x1080."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "ffmpeg",
+    "video-production",
+    "animation",
+    "rendering",
+    "media",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Ffmpeg",
+    "#VideoProduction",
+    "#Animation",
+    "#Rendering",
+    "#Media",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Assemble a numbered sequence of trusted PNG frames and optional local WAV narration into a bounded MP4 using an explicitly selected FFmpeg binary. Inputs: Frame count, fps and even output dimensions; trusted frame directory, optional audio file and new output path. Outputs: MP4 encode job plan or actual encoded file. Limits: No synthetic video creation by itself, remote media, arbitrary FFmpeg arguments or GPU selection. External FFmpeg build and codec licenses apply. Trusted local media only; max 600 frames and 1920x1080.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

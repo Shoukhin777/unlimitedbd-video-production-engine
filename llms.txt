@@ -1,0 +1,18 @@
+# UnlimitedBD Video Production Engine
+
+> Assemble a numbered sequence of trusted PNG frames and optional local WAV narration into a bounded MP4 using an explicitly selected FFmpeg binary.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Frame count, fps and even output dimensions; trusted frame directory, optional audio file and new output path.
+
+Outputs: MP4 encode job plan or actual encoded file.
+
+Limits: No synthetic video creation by itself, remote media, arbitrary FFmpeg arguments or GPU selection. External FFmpeg build and codec licenses apply. Trusted local media only; max 600 frames and 1920x1080.
